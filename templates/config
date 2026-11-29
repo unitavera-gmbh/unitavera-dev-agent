@@ -1,4 +1,4 @@
-IMAGE=ghcr.io/unitavera/dev-agent:latest
+IMAGE=ghcr.io/unitavera-gmbh/dev-agent:latest
 # max. parallel agents across ALL repos
 MAX_AGENTS=3
 AGENT_CPUS=2
